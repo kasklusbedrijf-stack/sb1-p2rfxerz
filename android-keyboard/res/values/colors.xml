@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Neon Colors -->
+    <color name="neon_blue">#00D4FF</color>
+    <color name="neon_blue_dark">#0099CC</color>
+    <color name="neon_blue_light">#33E0FF</color>
+
+    <!-- Secondary Neon Colors -->
+    <color name="neon_cyan">#00FFD1</color>
+    <color name="neon_cyan_dark">#00CC99</color>
+    <color name="neon_green">#39FF14</color>
+    <color name="neon_green_dark">#2BC910</color>
+
+    <!-- Accent Colors -->
+    <color name="neon_orange">#FF6B35</color>
+    <color name="neon_orange_dark">#CC5429</color>
+    <color name="neon_red">#FF1744</color>
+    <color name="neon_purple">#FF006E</color>
+
+    <!-- Dark Backgrounds -->
+    <color name="dark_bg">#0A0A0F</color>
+    <color name="surface_dark">#1A1A2E</color>
+    <color name="surface_dark_light">#16213E</color>
+    <color name="surface_dark_lighter">#0F3460</color>
+
+    <!-- Grayscale -->
+    <color name="white">#FFFFFF</color>
+    <color name="white_80">#CCCCCC</color>
+    <color name="white_60">#999999</color>
+    <color name="white_40">#666666</color>
+    <color name="gray">#333333</color>
+    <color name="gray_light">#555555</color>
+    <color name="black">#000000</color>
+
+    <!-- Semantic Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+
+    <!-- Glow Colors (for shadow/blur effects) -->
+    <color name="glow_blue">#4400D4FF</color>
+    <color name="glow_cyan">#4400FFD1</color>
+    <color name="glow_green">#4439FF14</color>
+    <color name="glow_orange">#44FF6B35</color>
+</resources>

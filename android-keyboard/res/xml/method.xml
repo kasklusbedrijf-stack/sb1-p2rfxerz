@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<input-method xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="com.neontype.keyboard.ui.SettingsActivity"
+    android:supportsSwitchingToNextInputMethod="true"
+    android:supportsSwitch="true">
+    <subtype
+        android:name="Multilingual"
+        android:imeSubtypeLocale="en_US"
+        android:imeSubtypeExtraValue="Default=true"
+        android:imeSubtypeMode="keyboard" />
+</input-method>
